@@ -7,4 +7,6 @@ next-env.d.ts
 dist/
 *.js.map
 .env
+.env.*
+!.env.example
 *.env
