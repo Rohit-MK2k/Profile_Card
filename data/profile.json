@@ -1,0 +1,304 @@
+{
+  "name": "Rohit Malakar",
+  "professionalRole": "Full-stack and Backend Engineer",
+  "bio": "Full-stack and backend engineer specializing in Python/FastAPI and TypeScript/NestJS distributed architectures, applied AI pipelines, and Spec-Driven Development. Engineered 0-to-1 production backends at Tutopia supporting a 10,000+ active user ecosystem with 40% reduced auth latency and 70% audio API call reduction. Experienced architecting modular systems using Hexagonal Architecture, real-time LiveKit/WebRTC voice agents, and native Firestore vector search.",
+  "location": "Kolkata, West Bengal, India",
+  "contact": {
+    "email": "rohit.malakar821@gmail.com",
+    "phone": "+91-9007838445",
+    "linkedin": "https://linkedin.com/in/rohit-malakar-06630a196",
+    "github": "https://github.com/Rohit-MK2k",
+    "leetcode": "https://leetcode.com/u/Rohit-MK2k"
+  },
+  "skills": [
+    {
+      "name": "Python",
+      "category": "Languages"
+    },
+    {
+      "name": "TypeScript",
+      "category": "Languages"
+    },
+    {
+      "name": "JavaScript",
+      "category": "Languages"
+    },
+    {
+      "name": "SQL",
+      "category": "Languages"
+    },
+    {
+      "name": "Solidity",
+      "category": "Languages"
+    },
+    {
+      "name": "FastAPI",
+      "category": "Backend"
+    },
+    {
+      "name": "NestJS",
+      "category": "Backend"
+    },
+    {
+      "name": "Node.js",
+      "category": "Backend"
+    },
+    {
+      "name": "Express",
+      "category": "Backend"
+    },
+    {
+      "name": "Hexagonal Architecture",
+      "category": "Backend"
+    },
+    {
+      "name": "Scalable REST APIs",
+      "category": "Backend"
+    },
+    {
+      "name": "JWT Auth",
+      "category": "Backend"
+    },
+    {
+      "name": "WebSockets",
+      "category": "Backend"
+    },
+    {
+      "name": "Server-Sent Events",
+      "category": "Backend"
+    },
+    {
+      "name": "LangChain",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "LiveKit",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "Google Gemini API",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "OpenAI Realtime API",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "Vector Embeddings",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "Native Cosine Search",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "RAG",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "MCP",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "Prompt Engineering",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "YOLOv8",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "TensorFlow.js",
+      "category": "AI & Applied ML"
+    },
+    {
+      "name": "PostgreSQL",
+      "category": "Databases & Cache"
+    },
+    {
+      "name": "Redis",
+      "category": "Databases & Cache"
+    },
+    {
+      "name": "Firestore",
+      "category": "Databases & Cache"
+    },
+    {
+      "name": "MongoDB",
+      "category": "Databases & Cache"
+    },
+    {
+      "name": "Alembic",
+      "category": "Databases & Cache"
+    },
+    {
+      "name": "AWS EC2",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "AWS S3",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Google Cloud Run",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Cloud Storage",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Cloud Scheduler",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Docker",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Git",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "GitHub Actions CI/CD",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Vitest",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Jest",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "Supertest",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "name": "React 18",
+      "category": "Frontend & DSA"
+    },
+    {
+      "name": "Next.js 16",
+      "category": "Frontend & DSA"
+    },
+    {
+      "name": "Vite",
+      "category": "Frontend & DSA"
+    },
+    {
+      "name": "Tailwind CSS",
+      "category": "Frontend & DSA"
+    },
+    {
+      "name": "Chakra UI",
+      "category": "Frontend & DSA"
+    },
+    {
+      "name": "Spec-Driven Development",
+      "category": "Frontend & DSA"
+    },
+    {
+      "name": "SOLID Principles",
+      "category": "Frontend & DSA"
+    },
+    {
+      "name": "Clean Architecture",
+      "category": "Frontend & DSA"
+    }
+  ],
+  "workExperience": [
+    {
+      "company": "Tutopia Pvt. Ltd.",
+      "role": "AI Engineer (Assistance AI Officer)",
+      "location": "Kolkata, India",
+      "startDate": "2024-07",
+      "endDate": "2026-05",
+      "responsibilities": [
+        "Architected and led 0-to-1 development of a two-surface production FastAPI backend with separated user and admin APIs and 130+ REST endpoints as a modular monolith on AWS EC2, leading a 2-person backend and AI team while reporting to the Founder/MD and aligning API contracts with an outsourced frontend team.",
+        "Owned a 25-table PostgreSQL schema with 39 automated Alembic migrations and refactored ORM query loading, isolating collection loading from 1-to-1 state joins with composite unique constraints and Redis caching to prevent N+1 and Cartesian join bottlenecks.",
+        "Engineered the FastAPI and LiveKit WebRTC real-time voice control plane covering room lifecycle, signed grants, Redis TTL state, and metadata sync, and directed migration from a cascaded STT-LLM-ElevenLabs Multilingual v2 TTS prototype to OpenAI’s mini Realtime model to eliminate multi-hop turn latency and lower live voice unit costs.",
+        "Designed dual-transport JWT authentication using HTTP-only cookies with Bearer fallback, stateless admin claim checks with Redis profile caching, and connection-pooled Redis caching for ephemeral OTPs, rate-limited resets, scoped context tokens, and in-flight state.",
+        "Built an S3-compatible media pipeline on AWS S3 and local object storage with two-stage lifecycle promotion, Redis-cached pre-signed URLs, and chunked byte-range streaming for anti-piracy playback.",
+        "Containerized the multi-service stack with Docker, health-check-gated migrations, and GitHub Actions CI/CD to AWS EC2; built multi-provider LLM orchestration, an automated multi-phase local-LLM document-to-JSON visual prompt pipeline with deterministic style resolution, and cross-team AI workflow automations compressing multi-month production cycles to weeks or days and hours-long tasks to minutes."
+      ],
+      "achievements": [
+        "Reduced auth latency by 40%.",
+        "Cut audio API requests by 70% and accelerated load times by 60% versus uncached lookup and signing."
+      ]
+    },
+    {
+      "company": "CracKube.com",
+      "role": "Front End Developer Intern",
+      "location": "Chennai, Tamil Nadu",
+      "startDate": "2023-03",
+      "endDate": "2023-06",
+      "responsibilities": [
+        "Built responsive user dashboard and landing page components using React.js.",
+        "Coordinated with backend engineers on client-side REST API integration, state management, and interface performance."
+      ],
+      "achievements": []
+    }
+  ],
+  "projects": [
+    {
+      "name": "Journ",
+      "description": "Private digital journaling platform built with Next.js 16 and a 3-tier NestJS backend deployed to Google Cloud Run with scale-to-zero.",
+      "technologies": [
+        "Next.js 16",
+        "NestJS",
+        "Google Cloud Run",
+        "Firestore",
+        "SSE"
+      ],
+      "contributions": [
+        "Features normalized Firestore subcollections, Gemini embedding-2 dense vectors and native cosine index for semantic search, Server-Sent Events AI streaming, and a Cloud Storage orphan cleanup cron."
+      ],
+      "outcomes": [
+        "$0/month idle cost",
+        "98/100 Lighthouse",
+        "48ms p95 latency",
+        "Sub-150ms semantic search",
+        "Avoided dual-write sync drift",
+        "Approximately 410ms first-token latency"
+      ]
+    },
+    {
+      "name": "LocoChat",
+      "description": "Local-first AI desktop client engineered in TypeScript with strict Core/Skin separation.",
+      "technologies": [
+        "TypeScript",
+        "Google Gemini API",
+        "OpenRouter",
+        "JsonSessionStore"
+      ],
+      "contributions": [
+        "Built multi-provider LLM abstraction across Google Gemini and OpenRouter, JsonSessionStore repository persistence, error classification for model deprecation, and native testing architecture."
+      ],
+      "outcomes": []
+    }
+  ],
+  "education": [
+    {
+      "institution": "Vellore Institute of Technology (VIT)",
+      "degree": "Master of Computer Applications (MCA)",
+      "fieldOfStudy": "Computer Applications",
+      "startDate": "2022-09",
+      "graduationDate": "2024-07",
+      "location": "Chennai, Tamil Nadu"
+    },
+    {
+      "institution": "Presidency University",
+      "degree": "Bachelor of Computer Applications (BCA)",
+      "fieldOfStudy": "Computer Applications",
+      "startDate": "2019-07",
+      "graduationDate": "2022-07",
+      "location": "Bangalore, Karnataka"
+    }
+  ],
+  "certifications": [],
+  "additionalAchievements": [
+    "170+ LeetCode problems solved"
+  ]
+}
