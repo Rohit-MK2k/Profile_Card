@@ -1,0 +1,58 @@
+{
+  "name": "Alex Example",
+  "professionalRole": "Software Engineer",
+  "bio": "Builds web applications.",
+  "skills": [
+    {
+      "name": "TypeScript",
+      "category": "Language"
+    },
+    {
+      "name": "React"
+    }
+  ],
+  "workExperience": [
+    {
+      "company": "Example Co",
+      "role": "Engineer",
+      "startDate": "2022-01-01",
+      "endDate": null,
+      "responsibilities": [
+        "Build applications"
+      ],
+      "achievements": [
+        "Delivered a dashboard"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Dashboard",
+      "description": "Reporting application",
+      "technologies": [
+        "React"
+      ],
+      "contributions": [
+        "Built views"
+      ],
+      "outcomes": [
+        "Simplified reporting"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Example University",
+      "degree": "BSc",
+      "fieldOfStudy": "Computing",
+      "graduationDate": "2020-06-01"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Example Certificate",
+      "issuingOrganization": "Example Institute",
+      "issueDate": "2023-01-01"
+    }
+  ]
+}
